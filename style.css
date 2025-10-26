@@ -1,0 +1,195 @@
+/* تصميم عام للصفحة */
+body {
+  font-family: "Cairo", sans-serif; /* خط عربي مناسب */
+  background: #f7f9fc; /* خلفية فاتحة */
+  color: #333; /* لون النص */
+  direction:ltr;
+  padding: 20px; /* هوامش داخلية */
+  margin: 0; /* إزالة الهوامش الافتراضية */
+  line-height: 1.6; /* تحسين القراءة */
+}
+
+/* تصميم قسم الإحصائيات */
+.stats {
+  background: #e0f7fa; /* خلفية زرقاء فاتحة */
+  padding: 15px; /* هوامش داخلية */
+  border-radius: 10px; /* زوايا مستديرة */
+  margin-bottom: 20px; /* مسافة تحت */
+  text-align: center; /* توسيط النص */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* ظل خفيف */
+}
+
+.stats h2 {
+  margin: 0; /* إزالة الهوامش */
+  color: #007bff; /* لون أزرق */
+}
+
+/* تصميم بيانات الإحصائيات */
+.stats-data {
+  background: #38333338; /* خلفية بيضاء */
+  padding: 10px; /* هوامش داخلية */
+  border-radius: 8px; /* زوايا مستديرة */
+  margin-bottom: 20px; /* مسافة تحت */
+  text-align: center; /* توسيط */
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1); /* ظل خفيف */
+  display: flex;
+  justify-content: space-around;
+}
+
+.stat1{
+  background-color: rgba(248, 1, 1, 0.082);
+  border-radius: 25px;
+  padding: 10px;
+  color: red;
+  width: 10%;
+}
+
+
+.stat2{
+  background-color: rgba(1, 248, 22, 0.212);
+  border-radius: 25px;
+  padding: 10px;
+  color: rgb(12, 97, 24);
+  width: 10%;
+}
+
+.stats-data p {
+  margin: 5px 0; /* هوامش صغيرة */
+  font-size: 16px; /* حجم الخط */
+}
+
+/* تصميم الحاوي الرئيسي للكروت */
+.container {
+  display: grid; /* شبكة للتنظيم */
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* أعمدة تتكيف (زيادة العرض للكروت الكبيرة) */
+  gap: 15px; /* مسافة بين الكروت */
+  direction: rtl;
+  
+}
+
+/* تصميم كل كارت طالب */
+.student {
+  background: #00f7ff9d; /* خلفية بيضاء */
+  border: 1px solid #ddd; /* حدود خفيفة */
+  padding: 20px; /* هوامش داخلية أكبر للمحتوى */
+  border-radius: 10px; /* زوايا مستديرة */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05); /* ظل خفيف */
+  transition: 0.3s; /* انتقال سلس */
+  text-align: right; /* توسيط النصوص للـ RTL */
+}
+
+/* تأثير عند التمرير على الكارت */
+.student:hover {
+  transform: scale(1.02); /* تكبير خفيف */
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.788); /* ظل أقوى */
+}
+
+/* تنسيق العناوين داخل الكارت */
+.student h2 {
+  margin: 0 0 10px 0; /* هوامش */
+  color: #007bff; /* لون أزرق للاسم */
+  font-size: 20px; /* حجم أكبر */
+  border-bottom: 1px solid #eee; /* خط تحت الاسم */
+  padding-bottom: 5px; /* مسافة */
+}
+
+.student h3 {
+  margin: 10px 0; /* هوامش */
+  font-size: 16px; /* حجم مناسب */
+  color: #555; /* لون رمادي */
+}
+
+/* تنسيق الفقرات داخل الكارت */
+.student p {
+  margin: 5px 0; /* هوامش صغيرة */
+  font-size: 14px; /* حجم الخط */
+}
+
+/* تنسيق الخط الفاصل */
+.student hr {
+  border: none; /* إزالة الحدود الافتراضية */
+  border-top: 1px solid #eee; /* خط رفيع */
+  margin: 10px 0; /* هوامش */
+}
+
+/* استجابة للشاشات الصغيرة */
+@media (max-width: 768px) {
+  .container {
+    grid-template-columns: 1fr; /* كارت واحد في الصف على الهواتف */
+  }
+  .student {
+    padding: 15px; /* هوامش أصغر */
+  }
+}
+
+.need , .new , .exce{
+  text-align: center ;
+  align-items: center;
+}
+
+.card1{
+  background-color: #00ff4060;
+  border-radius: 25px;
+  padding: 10px;
+  color: rgb(253, 252, 252);
+  text-align: center;
+}
+.card2{
+  background-color: #1eff008f;
+  border-radius: 25px;
+  padding: 10px;
+  color: rgb(253, 252, 252);
+  text-align: center;
+}
+.card3{
+  background-color: #00a2ff7c;
+  border-radius: 25px;
+  padding: 10px;
+  color: rgb(253, 252, 252);
+  text-align: center;
+}
+.card4{
+  background-color: #ff9900b3;
+  border-radius: 25px;
+  padding: 10px;
+  color: rgb(253, 252, 252);
+  text-align: center;
+}
+
+.card5{
+  background-color: #ff4800b3;
+  border-radius: 25px;
+  padding: 10px;
+  color: rgb(253, 252, 252);
+  text-align: center;
+}
+.card6{
+  background-color: #fffb007e;
+  border-radius: 25px;
+  padding: 10px;
+  color: rgb(253, 252, 252);
+  text-align: center;
+}
+.card7{
+  background-color: #ff000088;
+  border-radius: 25px;
+  padding: 10px;
+  color: rgb(253, 252, 252);
+  text-align: center;
+}
+.card8{
+  background-color: #b8b8b888;
+  border-radius: 25px;
+  padding: 10px;
+  color: rgb(253, 252, 252);
+  text-align: center;
+}
+.nmm{
+  text-align: center;
+}
+.hader{
+  color: #00ff40;
+}
+.gaeb{
+  color: #ff0000;
+}
